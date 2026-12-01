@@ -52,6 +52,19 @@
           "input_cached": null
         }
       ]
+    },
+    {
+      "id": "amazon-ergo",
+      "name": "Amazon Ergo",
+      "price_history": [
+        {
+          "input": 1,
+          "output": 3,
+          "from_date": null,
+          "to_date": null,
+          "input_cached": 0.03
+        }
+      ]
     }
   ]
 }
