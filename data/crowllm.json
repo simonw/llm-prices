@@ -65,6 +65,19 @@
           "input_cached": 0.09
         }
       ]
+    },
+    {
+      "id": "claude-opus-4-7",
+      "name": "Claude Opus 4.7",
+      "price_history": [
+        {
+          "input": 5,
+          "output": 25,
+          "from_date": null,
+          "to_date": null,
+          "input_cached": 0.35
+        }
+      ]
     }
   ]
 }
