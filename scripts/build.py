@@ -61,6 +61,18 @@ def current_price_for(model, as_of):
     )
 
 
+def token_prices(price_record):
+    prices = {
+        'input': price_record['input'],
+        'output': price_record['output'],
+        'input_cached': price_record.get('input_cached')
+    }
+    for key in ('cache_write', 'cache_storage_per_hour'):
+        if key in price_record:
+            prices[key] = price_record[key]
+    return prices
+
+
 # Build current-v1.json
 print('Building current-v1.json...')
 current_prices = []
@@ -77,9 +89,7 @@ for file in vendor_files:
                 'id': model['id'],
                 'vendor': vendor_data['vendor'],
                 'name': model['name'],
-                'input': current_price['input'],
-                'output': current_price['output'],
-                'input_cached': current_price.get('input_cached')
+                **token_prices(current_price)
             })
 
 current_json = {
@@ -109,9 +119,7 @@ for file in vendor_files:
                 'id': model['id'],
                 'vendor': vendor_data['vendor'],
                 'name': model['name'],
-                'input': price_record['input'],
-                'output': price_record['output'],
-                'input_cached': price_record.get('input_cached'),
+                **token_prices(price_record),
                 'from_date': price_record['from_date'],
                 'to_date': price_record['to_date']
             })

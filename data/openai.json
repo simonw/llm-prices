@@ -709,7 +709,11 @@
           "output": 0.5,
           "from_date": null,
           "to_date": null,
-          "input_cached": 0.01
+          "input_cached": 0.01,
+          "cache_write": {
+            "30m": 0.125,
+            "12h": 0.25
+          }
         }
       ]
     },
@@ -722,7 +726,11 @@
           "output": 0.75,
           "from_date": null,
           "to_date": null,
-          "input_cached": 0.02
+          "input_cached": 0.02,
+          "cache_write": {
+            "30m": 0.25,
+            "12h": 0.5
+          }
         }
       ]
     },
@@ -761,7 +769,11 @@
           "output": 5.0,
           "from_date": null,
           "to_date": null,
-          "input_cached": 0.05
+          "input_cached": 0.05,
+          "cache_write": {
+            "30m": 1.25,
+            "12h": 2.5
+          }
         }
       ]
     },
@@ -774,7 +786,11 @@
           "output": 7.5,
           "from_date": null,
           "to_date": null,
-          "input_cached": 0.1
+          "input_cached": 0.1,
+          "cache_write": {
+            "30m": 2.5,
+            "12h": 5
+          }
         }
       ]
     },
@@ -813,7 +829,11 @@
           "output": 10,
           "from_date": null,
           "to_date": null,
-          "input_cached": 0.1
+          "input_cached": 0.1,
+          "cache_write": {
+            "30m": 2.5,
+            "12h": 5
+          }
         }
       ]
     },
@@ -826,7 +846,45 @@
           "output": 15,
           "from_date": null,
           "to_date": null,
-          "input_cached": 0.2
+          "input_cached": 0.2,
+          "cache_write": {
+            "30m": 5,
+            "12h": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "gpt-6.3-astra",
+      "name": "GPT-6.3 Astra ≤272k",
+      "price_history": [
+        {
+          "input": 8,
+          "output": 40,
+          "from_date": null,
+          "to_date": null,
+          "input_cached": 0.4,
+          "cache_write": {
+            "30m": 10,
+            "12h": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "gpt-6.3-astra-272k",
+      "name": "GPT-6.3 Astra >272k",
+      "price_history": [
+        {
+          "input": 16,
+          "output": 60,
+          "from_date": null,
+          "to_date": null,
+          "input_cached": 0.8,
+          "cache_write": {
+            "30m": 20,
+            "12h": 40
+          }
         }
       ]
     },
