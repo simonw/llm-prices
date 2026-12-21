@@ -197,6 +197,23 @@
       ]
     },
     {
+      "id": "claude-sonnet-5-6",
+      "name": "Claude Sonnet 5.6",
+      "price_history": [
+        {
+          "input": 2,
+          "output": 10,
+          "from_date": null,
+          "to_date": null,
+          "input_cached": 0.1,
+          "cache_write": {
+            "5m": 2.5,
+            "1h": 4
+          }
+        }
+      ]
+    },
+    {
       "id": "claude-opus-4",
       "name": "Claude Opus 4",
       "price_history": [
@@ -297,6 +314,23 @@
           "from_date": null,
           "to_date": null,
           "input_cached": 0.2
+        }
+      ]
+    },
+    {
+      "id": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "price_history": [
+        {
+          "input": 4,
+          "output": 20,
+          "from_date": null,
+          "to_date": null,
+          "input_cached": 0.2,
+          "cache_write": {
+            "5m": 5,
+            "1h": 8
+          }
         }
       ]
     },
