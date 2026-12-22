@@ -2,41 +2,26 @@
   "vendor": "uncensoredlabs",
   "models": [
     {
-      "id": "deepseek-v4.1-flash-1017-abliterated",
-      "name": "DeepSeek V4.1 Flash 1017 Abliterated",
+      "id": "deepseek-v4.1-flash-1214",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "price_history": [
+        {
+          "input": 0.04,
+          "output": 0.12,
+          "from_date": null,
+          "to_date": null
+        }
+      ]
+    },
+    {
+      "id": "deepseek-v4.1-flash-1214-abliterated",
+      "name": "DeepSeek V4.1 Flash 1214 Abliterated",
       "price_history": [
         {
           "input": 0.12,
           "output": 0.45,
           "from_date": null,
-          "to_date": null,
-          "input_cached": 0.019
-        }
-      ]
-    },
-    {
-      "id": "deepseek-v4.1-flash-abliterated-fast",
-      "name": "DeepSeek V4.1 Flash 1017 Fast Abliterated",
-      "price_history": [
-        {
-          "input": 0.12,
-          "output": 0.45,
-          "from_date": null,
-          "to_date": null,
-          "input_cached": 0.025
-        }
-      ]
-    },
-    {
-      "id": "deepseek-v4.1-flash-fast",
-      "name": "DeepSeek V4.1 Flash 1017",
-      "price_history": [
-        {
-          "input": 0.01,
-          "output": 0.08,
-          "from_date": null,
-          "to_date": null,
-          "input_cached": 0.002
+          "to_date": null
         }
       ]
     },
@@ -45,11 +30,10 @@
       "name": "GLM-5.3 Abliterated",
       "price_history": [
         {
-          "input": 1.0,
-          "output": 2.0,
+          "input": 1,
+          "output": 2,
           "from_date": null,
-          "to_date": null,
-          "input_cached": 0.15
+          "to_date": null
         }
       ]
     },
@@ -61,8 +45,7 @@
           "input": 0.12,
           "output": 0.5,
           "from_date": null,
-          "to_date": null,
-          "input_cached": 0.025
+          "to_date": null
         }
       ]
     },
@@ -74,8 +57,7 @@
           "input": 0.25,
           "output": 2.5,
           "from_date": null,
-          "to_date": null,
-          "input_cached": 0.15
+          "to_date": null
         }
       ]
     },
@@ -85,10 +67,9 @@
       "price_history": [
         {
           "input": 1.5,
-          "output": 3.0,
+          "output": 3,
           "from_date": null,
-          "to_date": null,
-          "input_cached": 0.15
+          "to_date": null
         }
       ]
     },
@@ -100,8 +81,31 @@
           "input": 0.02,
           "output": 0.08,
           "from_date": null,
-          "to_date": null,
-          "input_cached": 0.002
+          "to_date": null
+        }
+      ]
+    },
+    {
+      "id": "mistral-5-nano-abliterated",
+      "name": "Mistral 5 Nano Abliterated",
+      "price_history": [
+        {
+          "input": 0.06,
+          "output": 0.24,
+          "from_date": null,
+          "to_date": null
+        }
+      ]
+    },
+    {
+      "id": "qwen4-35b-a3b-abliterated",
+      "name": "Qwen4 35B A3B Abliterated",
+      "price_history": [
+        {
+          "input": 0.03,
+          "output": 0.12,
+          "from_date": null,
+          "to_date": null
         }
       ]
     }
