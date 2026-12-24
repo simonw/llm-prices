@@ -543,8 +543,15 @@
           "input": 4.0,
           "output": 20.0,
           "from_date": "2026-08-21",
-          "to_date": null,
+          "to_date": "2026-12-01",
           "input_cached": 0.40
+        },
+        {
+          "input": 5.0,
+          "output": 30.0,
+          "from_date": "2026-12-01",
+          "to_date": null,
+          "input_cached": 0.50
         }
       ]
     },
@@ -563,8 +570,15 @@
           "input": 8.0,
           "output": 30.0,
           "from_date": "2026-08-21",
-          "to_date": null,
+          "to_date": "2026-12-01",
           "input_cached": 0.80
+        },
+        {
+          "input": 10.0,
+          "output": 45.0,
+          "from_date": "2026-12-01",
+          "to_date": null,
+          "input_cached": 1.0
         }
       ]
     },
