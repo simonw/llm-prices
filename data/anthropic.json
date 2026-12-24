@@ -191,8 +191,15 @@
           "input": 2,
           "output": 10,
           "from_date": null,
-          "to_date": null,
+          "to_date": "2026-10-07",
           "input_cached": 0.2
+        },
+        {
+          "input": 2,
+          "output": 10,
+          "from_date": "2026-10-07",
+          "to_date": null,
+          "input_cached": 0.1
         }
       ]
     },

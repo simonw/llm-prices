@@ -138,7 +138,7 @@ def sort_key(item):
         else:
             date_sort = (1, '')
 
-    return (vendor_sort, id_sort, date_sort[0], '' if date_sort[1] == '' else tuple(reversed(date_sort[1].split('-'))))
+    return (vendor_sort, id_sort, date_sort[0], () if date_sort[1] == '' else tuple(reversed(date_sort[1].split('-'))))
 
 historical_prices.sort(key=sort_key)
 
