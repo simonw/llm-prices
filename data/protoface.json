@@ -1,0 +1,57 @@
+{
+  "vendor": "protoface",
+  "models": [
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "name": "DeepSeek V4.1 Flash (Protoface)",
+      "price_history": [
+        {
+          "input": 0.044,
+          "output": 0.22,
+          "input_cached": 0.0012,
+          "from_date": null,
+          "to_date": null
+        }
+      ]
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro",
+      "name": "Kimi K3.1 Pro (Protoface)",
+      "price_history": [
+        {
+          "input": 2,
+          "output": 10,
+          "input_cached": 0.2,
+          "from_date": null,
+          "to_date": null
+        }
+      ]
+    },
+    {
+      "id": "z-ai/glm-5.3",
+      "name": "GLM 5.3 (Protoface)",
+      "price_history": [
+        {
+          "input": 0.9,
+          "output": 4,
+          "input_cached": 0.2,
+          "from_date": null,
+          "to_date": null
+        }
+      ]
+    },
+    {
+      "id": "z-ai/glm-5.3-flash",
+      "name": "GLM 5.3 Flash (Protoface)",
+      "price_history": [
+        {
+          "input": 0.15,
+          "output": 0.5,
+          "input_cached": 0.03,
+          "from_date": null,
+          "to_date": null
+        }
+      ]
+    }
+  ]
+}
