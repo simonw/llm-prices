@@ -1,0 +1,113 @@
+{
+  "vendor": "uncensoredlabs",
+  "models": [
+    {
+      "id": "deepseek-v4.1-flash-1214",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "price_history": [
+        {
+          "input": 0.04,
+          "output": 0.12,
+          "from_date": null,
+          "to_date": null
+        }
+      ]
+    },
+    {
+      "id": "deepseek-v4.1-flash-1214-abliterated",
+      "name": "DeepSeek V4.1 Flash 1214 Abliterated",
+      "price_history": [
+        {
+          "input": 0.12,
+          "output": 0.45,
+          "from_date": null,
+          "to_date": null
+        }
+      ]
+    },
+    {
+      "id": "glm-5.3-abliterated",
+      "name": "GLM-5.3 Abliterated",
+      "price_history": [
+        {
+          "input": 1,
+          "output": 2,
+          "from_date": null,
+          "to_date": null
+        }
+      ]
+    },
+    {
+      "id": "glm-5.3-flash-abliterated",
+      "name": "GLM-5.3 Flash Abliterated",
+      "price_history": [
+        {
+          "input": 0.12,
+          "output": 0.5,
+          "from_date": null,
+          "to_date": null
+        }
+      ]
+    },
+    {
+      "id": "kimi-k3.1-pro",
+      "name": "Kimi K3.1 Pro",
+      "price_history": [
+        {
+          "input": 0.25,
+          "output": 2.5,
+          "from_date": null,
+          "to_date": null
+        }
+      ]
+    },
+    {
+      "id": "kimi-k3.1-pro-abliterated",
+      "name": "Kimi K3.1 Pro Abliterated",
+      "price_history": [
+        {
+          "input": 1.5,
+          "output": 3,
+          "from_date": null,
+          "to_date": null
+        }
+      ]
+    },
+    {
+      "id": "minimax-m3.1-flash",
+      "name": "MiniMax M3.1 Flash",
+      "price_history": [
+        {
+          "input": 0.02,
+          "output": 0.08,
+          "from_date": null,
+          "to_date": null
+        }
+      ]
+    },
+    {
+      "id": "mistral-5-nano-abliterated",
+      "name": "Mistral 5 Nano Abliterated",
+      "price_history": [
+        {
+          "input": 0.06,
+          "output": 0.24,
+          "from_date": null,
+          "to_date": null
+        }
+      ]
+    },
+    {
+      "id": "qwen4-35b-a3b-abliterated",
+      "name": "Qwen4 35B A3B Abliterated",
+      "price_history": [
+        {
+          "input": 0.03,
+          "output": 0.12,
+          "from_date": null,
+          "to_date": null
+        }
+      ]
+    }
+  ]
+}
